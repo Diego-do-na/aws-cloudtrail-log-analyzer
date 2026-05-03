@@ -1,0 +1,150 @@
+{
+    "Records": [
+        {
+            "eventVersion": "1.08",
+            "userIdentity": {
+                "type": "IAMUser",
+                "principalId": "EXAMPLE6E4XEGITWATV6R",
+                "arn": "arn:aws:iam::123456789012:user/Mateo",
+                "accountId": "123456789012",
+                "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+                "userName": "Mateo",
+                "sessionContext": {
+                    "sessionIssuer": {},
+                    "webIdFederationData": {},
+                    "attributes": {
+                        "creationDate": "2023-07-19T21:11:57Z",
+                        "mfaAuthenticated": "false"
+                    }
+                }
+            },
+            "eventTime": "2023-07-19T21:17:28Z",
+            "eventSource": "ec2.amazonaws.com",
+            "eventName": "StartInstances",
+            "awsRegion": "us-east-1",
+            "sourceIPAddress": "192.0.2.0",
+            "requestParameters": {
+                "instancesSet": {
+                    "items": [
+                        {"instanceId": "i-EXAMPLE56126103cb"},
+                        {"instanceId": "i-EXAMPLEaff4840c22"}
+                    ]
+                }
+            },
+            "eventID": "e755e09c-42f9-4c5c-9064-EXAMPLE228c7",
+            "eventType": "AwsApiCall",
+            "managementEvent": true,
+            "recipientAccountId": "123456789012",
+            "eventCategory": "Management"
+        },
+        {
+            "eventVersion": "1.08",
+            "userIdentity": {
+                "type": "IAMUser",
+                "principalId": "AIDA6ON6E4XEGITEXAMPLE",
+                "arn": "arn:aws:iam::888888888888:user/Mary",
+                "accountId": "888888888888",
+                "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+                "userName": "Mary",
+                "sessionContext": {
+                    "sessionIssuer": {},
+                    "webIdFederationData": {},
+                    "attributes": {
+                        "creationDate": "2023-07-19T21:11:57Z",
+                        "mfaAuthenticated": "false"
+                    }
+                }
+            },
+            "eventTime": "2023-07-19T21:25:09Z",
+            "eventSource": "iam.amazonaws.com",
+            "eventName": "CreateUser",
+            "awsRegion": "us-east-1",
+            "sourceIPAddress": "192.0.2.0",
+            "requestParameters": {
+                "userName": "Richard"
+            },
+            "responseElements": {
+                "user": {
+                    "path": "/",
+                    "arn": "arn:aws:iam::888888888888:user/Richard",
+                    "userId": "AIDA6ON6E4XEP7EXAMPLE",
+                    "createDate": "Jul 19, 2023 9:25:09 PM",
+                    "userName": "Richard"
+                }
+            },
+            "eventID": "ba0801a1-87ec-4d26-be87-EXAMPLE75bbb",
+            "eventType": "AwsApiCall",
+            "managementEvent": true,
+            "recipientAccountId": "888888888888",
+            "eventCategory": "Management"
+        },
+        {
+            "eventVersion": "1.08",
+            "userIdentity": {
+                "type": "IAMUser",
+                "principalId": "AIDA6ON6E4XEGIEXAMPLE",
+                "arn": "arn:aws:iam::555555555555:user/Paulo",
+                "accountId": "555555555555",
+                "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+                "userName": "Paulo",
+                "sessionContext": {
+                    "sessionIssuer": {},
+                    "webIdFederationData": {},
+                    "attributes": {
+                        "creationDate": "2023-07-19T21:11:57Z",
+                        "mfaAuthenticated": "false"
+                    }
+                }
+            },
+            "eventTime": "2023-07-19T21:25:09Z",
+            "eventSource": "iam.amazonaws.com",
+            "eventName": "AddUserToGroup",
+            "awsRegion": "us-east-1",
+            "sourceIPAddress": "192.0.2.0",
+            "requestParameters": {
+                "groupName": "Admin",
+                "userName": "Jane"
+            },
+            "responseElements": null,
+            "eventID": "2939ba50-1d26-4a5a-83bd-EXAMPLE85850",
+            "eventType": "AwsApiCall",
+            "managementEvent": true,
+            "recipientAccountId": "555555555555",
+            "eventCategory": "Management"
+        },
+        {
+            "eventVersion": "1.09",
+            "userIdentity": {
+                "type": "IAMUser",
+                "principalId": "AIDA6ON6E4XEGIEXAMPLE",
+                "arn": "arn:aws:iam::111122223333:user/Terry",
+                "accountId": "111122223333",
+                "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+                "userName": "Terry",
+                "sessionContext": {
+                    "attributes": {
+                        "creationDate": "2023-07-19T21:11:57Z",
+                        "mfaAuthenticated": "false"
+                    }
+                }
+            },
+            "eventTime": "2023-07-19T21:35:03Z",
+            "eventSource": "cloudtrail.amazonaws.com",
+            "eventName": "UpdateTrail",
+            "awsRegion": "us-east-1",
+            "sourceIPAddress": "192.0.2.0",
+            "errorCode": "TrailNotFoundException",
+            "errorMessage": "Unknown trail: arn:aws:cloudtrail:us-east-1:111122223333:trail/myTrail2 for the user: 111122223333",
+            "requestParameters": {
+                "name": "myTrail2",
+                "isMultiRegionTrail": true
+            },
+            "responseElements": null,
+            "eventID": "694d604a-d190-4470-8dd1-EXAMPLEe20c1",
+            "eventType": "AwsApiCall",
+            "managementEvent": true,
+            "recipientAccountId": "111122223333",
+            "eventCategory": "Management"
+        }
+    ]
+}
